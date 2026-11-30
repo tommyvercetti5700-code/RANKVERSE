@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-11-29 07:44 UTC",
+  "last_updated": "2026-11-30 08:45 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-vdiZOK8Y6cA",
+      "title": "Day 1: \"Cyber Security, Data Protection and Digital Infrastructure in Schools \"",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=vdiZOK8Y6cA",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=vdiZOK8Y6cA",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-11-30",
+        "retrieval_date": "2026-11-30",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-11-30"
+      }
+    },
+    {
+      "id": "yt-9rOFUMVuidI",
+      "title": "Demonstration of Simulation on Number System",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=9rOFUMVuidI",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=9rOFUMVuidI",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-11-30",
+        "retrieval_date": "2026-11-30",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-11-30"
+      }
+    },
+    {
+      "id": "yt-6XjAUJUIxlw",
+      "title": "Chapter 4   The d-and f - Block Elements   Subject: Chemistry  (Grade: XII)",
+      "exam": "JEE",
+      "subject": "Chemistry",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=6XjAUJUIxlw",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=6XjAUJUIxlw",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-11-30",
+        "retrieval_date": "2026-11-30",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-11-30"
+      }
+    },
+    {
+      "id": "yt-PGM_JiS7x8M",
+      "title": "NCERT: चाँद का बच्चा (भाग - II)    چاند کا بچہ (حصہ-2)   विषयः उर्दू    (Grade: I)",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=PGM_JiS7x8M",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=PGM_JiS7x8M",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-11-30",
+        "retrieval_date": "2026-11-30",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-11-30"
+      }
+    },
     {
       "id": "yt-g7nLkZOlmr0",
       "title": "Leading Learning in Rural Government School: A Case Study of GIMS Lokipar, Madhya Pradesh",
