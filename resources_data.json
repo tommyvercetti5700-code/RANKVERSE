@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-04 01:15 UTC",
+  "last_updated": "2026-12-05 08:07 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-IxCt5S0stJw",
+      "title": "NIEPA : Transforming School Education Through Visionary Leadership and Innovation",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=IxCt5S0stJw",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=IxCt5S0stJw",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-05",
+        "retrieval_date": "2026-12-05",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-05"
+      }
+    },
+    {
+      "id": "yt-0kF11U4U5VE",
+      "title": "विषय:- योग के माध्यम से आंतरिक शांति विकसित करना / Cultivating Inner Calm Through Yoga",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=0kF11U4U5VE",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=0kF11U4U5VE",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-04",
+        "retrieval_date": "2026-12-05",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-05"
+      }
+    },
+    {
+      "id": "yt-gLPJG9Zihl4",
+      "title": "NCERT: Depreciation, Provision for Depreciation and Asset Disposal Account  Accountancy  (Grade: XI)",
+      "exam": "JEE",
+      "subject": "Accountancy",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=gLPJG9Zihl4",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=gLPJG9Zihl4",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-05",
+        "retrieval_date": "2026-12-05",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-05"
+      }
+    },
+    {
+      "id": "yt-5xlZ39Irv20",
+      "title": "NCERT: Consumer Protection  Subject: Business Studies  (Grade: XII)",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=5xlZ39Irv20",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=5xlZ39Irv20",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-05",
+        "retrieval_date": "2026-12-05",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-05"
+      }
+    },
     {
       "id": "yt-TWY5gia4aJo",
       "title": "NCERT  Chapter 1: Geometric 12 Twins  (Part-II)  Subject: Mathematics   (Grade: VII)   Live",
