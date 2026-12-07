@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-06 07:52 UTC",
+  "last_updated": "2026-12-07 08:39 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-jaCHh2xCybU",
+      "title": "Demonstration of Simulation to Verify the algebraic identity: (a+b)² = a² + 2ab + b²",
+      "exam": "JEE",
+      "subject": "Mathematics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=jaCHh2xCybU",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=jaCHh2xCybU",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-07",
+        "retrieval_date": "2026-12-07",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-07"
+      }
+    },
+    {
+      "id": "yt-KZbof8KCoX0",
+      "title": "दिन 1: \" विद्यालयों में साइबर सुरक्षा, आँकड़ों की सुरक्षा एवं डिजिटल अवसंरचना \"पर ऑनलाइन प्रशिक्षण\"",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=KZbof8KCoX0",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=KZbof8KCoX0",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-07",
+        "retrieval_date": "2026-12-07",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-07"
+      }
+    },
+    {
+      "id": "yt-sFGPOTL9aIw",
+      "title": "NCERT  Chapter 5: Plants and Animals Live Together    Subject: TWAU   (Grade: III)   Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=sFGPOTL9aIw",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=sFGPOTL9aIw",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-07",
+        "retrieval_date": "2026-12-07",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-07"
+      }
+    },
+    {
+      "id": "yt-__IHM6l1lGE",
+      "title": "NCERT Chapter 12 How Much Can We Spend?   Subject: Mathematics  (Grade: 1)  Live",
+      "exam": "JEE",
+      "subject": "Mathematics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=__IHM6l1lGE",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=__IHM6l1lGE",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-07",
+        "retrieval_date": "2026-12-07",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-07"
+      }
+    },
     {
       "id": "yt-IxCt5S0stJw",
       "title": "NIEPA : Transforming School Education Through Visionary Leadership and Innovation",
