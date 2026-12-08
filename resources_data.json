@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-07 08:39 UTC",
+  "last_updated": "2026-12-08 11:02 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-lMwErrbRBg4",
+      "title": "NCERT  Chapter 6: Paper Boats  Subject: English (Grade: III)   Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=lMwErrbRBg4",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=lMwErrbRBg4",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-08",
+        "retrieval_date": "2026-12-08",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-08"
+      }
+    },
+    {
+      "id": "yt-fXyxpzXrgnU",
+      "title": "NCERT  Chapter 13: The Transport Museum (Part - 1)  Subject: Mathematics  (Grade: IV)  Live",
+      "exam": "JEE",
+      "subject": "Mathematics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=fXyxpzXrgnU",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=fXyxpzXrgnU",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-08",
+        "retrieval_date": "2026-12-08",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-08"
+      }
+    },
+    {
+      "id": "yt-ufb1AhsMaLY",
+      "title": "NCERT अध्याय 9 मिठाइयों का सम्मेलन   विषयः हिन्दी  (Grade: IV)  Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=ufb1AhsMaLY",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=ufb1AhsMaLY",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-08",
+        "retrieval_date": "2026-12-08",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-08"
+      }
+    },
+    {
+      "id": "yt-1rnf2sXz5UQ",
+      "title": "दिन 2:  \"  विद्यालयों में एआई का जिम्मेदारीपूर्ण एवं सुरक्षित उपयोग",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=1rnf2sXz5UQ",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=1rnf2sXz5UQ",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-08",
+        "retrieval_date": "2026-12-08",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-08"
+      }
+    },
     {
       "id": "yt-jaCHh2xCybU",
       "title": "Demonstration of Simulation to Verify the algebraic identity: (a+b)² = a² + 2ab + b²",
