@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-09 11:44 UTC",
+  "last_updated": "2026-12-10 14:38 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-daSIan6AKoA",
+      "title": "NCERT Chapter 10: Light : Mirror and lenses (Part-2)  Subject: Science  (Grade: VIII)  Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=daSIan6AKoA",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=daSIan6AKoA",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-10",
+        "retrieval_date": "2026-12-10",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-10"
+      }
+    },
+    {
+      "id": "yt-5lOvsexV3Vc",
+      "title": "NCERT Chapter 7: Proportional Reasoning (Part-1) Subject: Mathematics (Grade: VIII)  Live",
+      "exam": "JEE",
+      "subject": "Mathematics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=5lOvsexV3Vc",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=5lOvsexV3Vc",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-10",
+        "retrieval_date": "2026-12-10",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-10"
+      }
+    },
+    {
+      "id": "yt-uB-0VWDshmc",
+      "title": "दिन 4:  \" शैक्षणिक संस्थानों में साइबर सुरक्षा से संबंधित कानूनी प्रावधान  \"  पर ऑनलाइन प्रशिक्षण \"",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=uB-0VWDshmc",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=uB-0VWDshmc",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-10",
+        "retrieval_date": "2026-12-10",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-10"
+      }
+    },
+    {
+      "id": "yt-0pZ_bkFq4cw",
+      "title": "Sahyog : From Body Clues to Burnout: How to Reset When You Feel Stuck",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=0pZ_bkFq4cw",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=0pZ_bkFq4cw",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-10",
+        "retrieval_date": "2026-12-10",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-10"
+      }
+    },
     {
       "id": "yt-dGCODBHRyx8",
       "title": "NCERT अध्याय 11: हमारे ये कलामंदिर   विषय: हिन्दी  (Grade: V)  Live",
