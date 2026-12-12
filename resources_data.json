@@ -1,9 +1,75 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-11 15:27 UTC",
+  "last_updated": "2026-12-12 14:56 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-hI4F_Av1_EQ",
+      "title": "विषय:- पाचन तंत्र की कार्यक्षमता में सहायक योग/ Yoga for Supporting Digestive System Function",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=hI4F_Av1_EQ",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=hI4F_Av1_EQ",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-12",
+        "retrieval_date": "2026-12-12",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-12"
+      }
+    },
+    {
+      "id": "yt-c0H5GbhZvY4",
+      "title": "NCERT:  Small Business and Enterprises  Subject: Business Studies  (Grade: XI)   Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=c0H5GbhZvY4",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=c0H5GbhZvY4",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-12",
+        "retrieval_date": "2026-12-12",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-12"
+      }
+    },
+    {
+      "id": "yt-AVQidQ37IKc",
+      "title": "NCERT: Data Structure in Python  Subject: Computer Science  (Grade: XII)   Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=AVQidQ37IKc",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=AVQidQ37IKc",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-12",
+        "retrieval_date": "2026-12-12",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-12"
+      }
+    },
     {
       "id": "yt-amAvDXCcqsQ",
       "title": "Bharatiya Bhasha Utsav 2026",
