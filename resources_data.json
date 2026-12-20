@@ -1,9 +1,75 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-19 05:29 UTC",
+  "last_updated": "2026-12-20 05:23 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-uVxy8CoPRCU",
+      "title": "विषय:-बच्चों में बेहतर संज्ञानात्मक क्षमता के लिए यौगिक प्रबंधन",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=uVxy8CoPRCU",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=uVxy8CoPRCU",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-19",
+        "retrieval_date": "2026-12-20",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-20"
+      }
+    },
+    {
+      "id": "yt-RVS82Je1VMI",
+      "title": "NCERT  Society, Law and Ethics  Subject: Computer Science  (Grade: XI)   Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=RVS82Je1VMI",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=RVS82Je1VMI",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-19",
+        "retrieval_date": "2026-12-20",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-20"
+      }
+    },
+    {
+      "id": "yt-Hd7Em39R9yo",
+      "title": "NCERT  Staffing  Subject: Business Studies  (Grade: XII)  Live",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=Hd7Em39R9yo",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=Hd7Em39R9yo",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-19",
+        "retrieval_date": "2026-12-20",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-20"
+      }
+    },
     {
       "id": "yt--LWsNahGLlA",
       "title": "NIEPA : Leading beyond Challenges: The Journey of TDM Ladakh Model High School, Gonpa, Leh",
