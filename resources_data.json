@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-20 05:23 UTC",
+  "last_updated": "2026-12-21 05:56 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-ZbisHYQMGRc",
+      "title": "Demonstration of Simulation on Membership Operators",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=ZbisHYQMGRc",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=ZbisHYQMGRc",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-21",
+        "retrieval_date": "2026-12-21",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-21"
+      }
+    },
+    {
+      "id": "yt-ABQaC91wTyY",
+      "title": "सीखने के प्रतिफल – आइए, आस-पास लिखी हुई बातों को जीवन से जोड़ना पहचानें |बुनियादी साक्षरता | ULLAS |",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=ABQaC91wTyY",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=ABQaC91wTyY",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-21",
+        "retrieval_date": "2026-12-21",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-21"
+      }
+    },
+    {
+      "id": "yt-i9268Pft5po",
+      "title": "दिन 1 : डिजिटल युग में कौशल शिक्षाः नीति, मार्ग और डिजिटल पारिस्थितिकी तंत्र",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=i9268Pft5po",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=i9268Pft5po",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-21",
+        "retrieval_date": "2026-12-21",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-21"
+      }
+    },
+    {
+      "id": "yt-eTicUDP3Yi8",
+      "title": "उल्लास – नव भारत साक्षरता कार्यक्रम (ULLAS – NBSK)",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=eTicUDP3Yi8",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=eTicUDP3Yi8",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-21",
+        "retrieval_date": "2026-12-21",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-21"
+      }
+    },
     {
       "id": "yt-uVxy8CoPRCU",
       "title": "विषय:-बच्चों में बेहतर संज्ञानात्मक क्षमता के लिए यौगिक प्रबंधन",
