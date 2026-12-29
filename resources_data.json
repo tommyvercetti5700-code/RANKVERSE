@@ -1,9 +1,97 @@
 {
   "schema_version": "3.0",
-  "last_updated": "2026-12-28 07:02 UTC",
+  "last_updated": "2026-12-29 07:28 UTC",
   "monetization_enabled": false,
   "affiliate_tag": "",
   "resources": [
+    {
+      "id": "yt-NFK6Y92-rFk",
+      "title": "Sahyog : When Emotions Take Over: Learning How to Balance",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=NFK6Y92-rFk",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=NFK6Y92-rFk",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-29",
+        "retrieval_date": "2026-12-29",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-29"
+      }
+    },
+    {
+      "id": "yt-WSjALIs8fRU",
+      "title": "Demonstration of Simulation on Arithmetic Operators",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=WSjALIs8fRU",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=WSjALIs8fRU",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-29",
+        "retrieval_date": "2026-12-29",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-29"
+      }
+    },
+    {
+      "id": "yt-KHteQO1AjLA",
+      "title": "NADA: BUILDING A CLEAN SPORT CULTUREEMPOWERING ATHLETES TO MAKE INFORMED CHOICES",
+      "exam": "JEE",
+      "subject": "Physics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=KHteQO1AjLA",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=KHteQO1AjLA",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-29",
+        "retrieval_date": "2026-12-29",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-29"
+      }
+    },
+    {
+      "id": "yt-eNGPB83J5xQ",
+      "title": "NCERT Chapter 4: Data Handling and Presentation  Subject: Mathematics (Grade: VI)  Live",
+      "exam": "JEE",
+      "subject": "Mathematics",
+      "format": "One-Shot Video",
+      "duration": "Official Lecture",
+      "source": "NCERT OFFICIAL (Official YouTube IFrame Embed)",
+      "directUrl": "https://www.youtube.com/watch?v=eNGPB83J5xQ",
+      "summary": "Verified lecture from NCERT OFFICIAL retrieved via public Atom feed.",
+      "recommendedBookId": "aff-hc-verma",
+      "provenance": {
+        "canonical_url": "https://www.youtube.com/watch?v=eNGPB83J5xQ",
+        "publisher": "NCERT OFFICIAL",
+        "language": "en",
+        "published_date": "2026-12-29",
+        "retrieval_date": "2026-12-29",
+        "license": "Standard YouTube Embed TOS",
+        "verification_status": "verified_https_allowlist",
+        "last_link_check": "2026-12-29"
+      }
+    },
     {
       "id": "yt-ZbisHYQMGRc",
       "title": "Demonstration of Simulation on Membership Operators",
